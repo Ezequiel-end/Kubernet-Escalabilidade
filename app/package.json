@@ -1,0 +1,12 @@
+{
+  "name": "kubernetes-escalabilidade-app",
+  "version": "1.0.0",
+  "description": "Aplicacao exemplo para atividade de Kubernetes com escalabilidade horizontal.",
+  "main": "server.js",
+  "scripts": {
+    "start": "node server.js"
+  },
+  "dependencies": {
+    "express": "^4.19.2"
+  }
+}
